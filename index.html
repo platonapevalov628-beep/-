@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SoleStyle | Магазин кроссовок</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА С НАВИГАЦИЕЙ -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">👟 SoleStyle</a>
+            <nav class="nav">
+                <a href="#catalog" class="nav__link">Каталог</a>
+                <a href="#reviews" class="nav__link">Отзывы</a>
+                <a href="#contact" class="nav__link">Контакты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Сменить тему">🌙</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">🔥 распродажа</span>
+                    <h1 class="hero__title">Стильная обувь <br>для каждого дня</h1>
+                    <p class="hero__desc">Кроссовки, кеды и ботинки от мировых брендов. Бесплатная доставка от 5000₽.</p>
+                    <a href="#catalog" class="btn btn-primary">Смотреть новинки →</a>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__image-placeholder">
+                        <span>👟✨</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРЕИМУЩЕСТВА -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Почему выбирают SoleStyle</h2>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🚚</div>
+                        <h3>Бесплатная доставка</h3>
+                        <p>При заказе от 5000 рублей</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🔄</div>
+                        <h3>Примерка дома</h3>
+                        <p>Примерьте до оплаты</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">✅</div>
+                        <h3>100% оригинал</h3>
+                        <p>Только лицензионные товары</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🎁</div>
+                        <h3>Бонусная программа</h3>
+                        <p>Кэшбек 10% на счет</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КАТАЛОГ / КАРТОЧКИ ТОВАРОВ -->
+        <section id="catalog" class="catalog">
+            <div class="container">
+                <h2 class="section-title">Популярные модели</h2>
+                <div class="catalog__grid" id="catalogGrid">
+                    <!-- Карточки будут загружены через JS -->
+                </div>
+                <div class="catalog__button-wrapper">
+                    <button class="btn btn-outline" id="showMoreBtn">Показать ещё</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОТЗЫВЫ -->
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2 class="section-title">Отзывы покупателей</h2>
+                <div class="reviews__grid">
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p class="review-card__text">Кроссовки приехали за 2 дня. Качество отличное, размер подошел идеально. Буду заказывать ещё!</p>
+                        <span class="review-card__author">— Анна С.</span>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★☆</div>
+                        <p class="review-card__text">Хороший магазин, большой выбор. Цены приятные. Минус звезда за долгую обработку заказа.</p>
+                        <span class="review-card__author">— Максим К.</span>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p class="review-card__text">Лучший магазин обуви! Примерка дома — это спасение. Всем советую SoleStyle.</p>
+                        <span class="review-card__author">— Елена П.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФОРМА ОБРАТНОЙ СВЯЗИ -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Остались вопросы?</h2>
+                <div class="contact__wrapper">
+                    <form class="contact-form" id="feedbackForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Александр">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Ваш вопрос или отзыв..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <div class="logo">👟 SoleStyle</div>
+                <p>Стильная обувь для настоящих ценителей</p>
+            </div>
+            <div class="footer__col">
+                <h4>Навигация</h4>
+                <a href="#catalog">Каталог</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contact">Контакты</a>
+            </div>
+            <div class="footer__col">
+                <h4>Соцсети</h4>
+                <div class="social-links">
+                    
+                    <a href="#" aria-label="Telegram">💬 Telegram</a>
+                    <a href="#" aria-label="VK">📘 VK</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2025 SoleStyle. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
